@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking & Contact | Mountain Tour & Travel Agency</title>
+<meta name="description" content="Mountain Tour & Travel Agency — Your Journey, Our Passion. Tour packages, ticket assistance, honeymoon trips, events and car rental across Northeast India.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="container"><span>📍 Charaideo, Assam, India</span><span>Call / WhatsApp: <a href="tel:+919954706995">9954706995</a> · <a href="mailto:mohonkhirod63@gmail.com">mohonkhirod63@gmail.com</a></span></div></div>
+<nav class="navbar"><div class="container navinner">
+<a class="brand" href="index.html"><span class="brandmark">✦</span><span>MTTA <small>THE EASTERN CHAPTER</small></span></a>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+<div class="navlinks" id="navlinks">
+<a href="index.html">Home</a><a href="tours.html">Tour Packages</a><a href="tickets.html">Tickets</a><a href="honeymoon.html">Honeymoon</a><a href="events.html">Events & Parties</a><a href="cars.html">Car Rental</a><a href="booking.html">Booking / Contact</a>
+</div><a class="btn nav-cta" href="booking.html">Plan Your Trip</a>
+</div></nav>
+
+<header class="pagehero"><div class="container"><div class="eyebrow">LET'S GET YOU MOVING</div><h1>Booking & Enquiry</h1><p>Tell us what you need. Submit an enquiry to receive a request ID and continue with our team on WhatsApp.</p></div></header>
+<section class="section"><div class="container split" style="align-items:start"><div><div class="eyebrow">REQUEST A SERVICE</div><h2>Plan your next journey with MTTA</h2><p class="muted">Use this form for tour packages, flight/train ticket assistance, honeymoon trips, cocktail parties, car rental and other travel services.</p><ul class="checklist"><li>Personalised travel enquiry</li><li>Unique enquiry ID generated on this device</li><li>WhatsApp enquiry hand-off</li><li>Team follow-up for availability and quotation</li></ul><div class="notice"><b>Important:</b> Submitting this form creates an enquiry request only. It does not confirm a booking, issue a ticket or collect payment.</div><p><b>Phone / WhatsApp:</b> <a href="tel:+919954706995">9954706995</a><br><b>Email:</b> mohonkhirod@gmail.com<br><b>Office:</b> Charaideo, Assam, India</p></div>
+<div class="form-card"><h2 style="font-size:27px;margin-top:0">Send Your Enquiry</h2>
+<form id="bookingForm">
+<div class="form-grid">
+<div class="field"><label>FULL NAME *</label><input name="name" required placeholder="Your name"></div>
+<div class="field"><label>MOBILE NUMBER *</label><input name="phone" required inputmode="tel" pattern="[0-9+ -]{8,16}" placeholder="10-digit mobile number"></div>
+<div class="field"><label>EMAIL</label><input name="email" type="email" placeholder="you@example.com"></div>
+<div class="field"><label>SERVICE *</label><select name="service" id="service" required><option value="">Select service</option><option>Tour Package</option><option>Ticket Assistance</option><option>Honeymoon Package</option><option>Cocktail Party / Event</option><option>Car Rental</option><option>Corporate / Group Travel</option><option>Other Travel Service</option></select></div>
+<div class="field"><label>DESTINATION / ROUTE</label><input name="destination" placeholder="Where would you like to go?"></div>
+<div class="field"><label>TRAVEL / EVENT DATE</label><input name="date" type="date"></div>
+<div class="field"><label>NUMBER OF GUESTS</label><input name="guests" type="number" min="1" placeholder="e.g. 2"></div>
+<div class="field"><label>BUDGET (OPTIONAL)</label><input name="budget" placeholder="Your approximate budget"></div>
+<div class="field full"><label>UPLOAD TRAVEL / EVENT PHOTO (OPTIONAL)</label><input name="photo" id="customerPhoto" type="file" accept="image/*"><small class="muted">Photo preview is shown on this device. It is not uploaded to a server.</small><img id="photoPreview" alt="Selected photo preview" style="display:none;max-width:180px;max-height:150px;object-fit:cover;border-radius:10px;margin-top:8px"></div>
+<div class="field full"><label>DETAILS / SPECIAL REQUIREMENTS</label><textarea name="details" placeholder="Tell us your itinerary, ticket route, vehicle type, event requirements, hotel preference, etc."></textarea></div>
+</div>
+<button class="btn dark" type="submit" style="width:100%;margin-top:18px">Generate Enquiry ID & Continue</button>
+</form>
+<div class="booking-result" id="bookingResult" aria-live="polite"></div>
+</div></div></section>
+<section class="section soft"><div class="container"><div class="section-head"><div><div class="eyebrow">HOW IT WORKS</div><h2>From enquiry to confirmation</h2></div></div><div class="steps"><div class="step"><strong>1</strong><h3>Submit enquiry</h3><p class="muted">Share your details and service requirements.</p></div><div class="step"><strong>2</strong><h3>Get a quotation</h3><p class="muted">Our team checks availability and contacts you.</p></div><div class="step"><strong>3</strong><h3>Confirm booking</h3><p class="muted">Booking is confirmed only after written confirmation and applicable payment.</p></div></div><div class="notice" style="margin-top:22px"><b>OTP & secure login:</b> Real SMS OTP delivery and verification require a secure backend and an SMS/WhatsApp verification provider. This static GitHub Pages website does not send or verify OTPs. Do not enter passwords, card details or sensitive identity information here.</div></div></section>
+
+<footer class="footer"><div class="container"><div class="footergrid">
+<div><a class="brand" href="index.html"><span class="brandmark">✦</span><span style="color:#fff">MOUNTAIN TOUR & TRAVEL AGENCY<small style="color:#c3d0d8">THE EASTERN CHAPTER</small></span></a><p>Your Journey, Our Passion! Discover Northeast India and beyond with thoughtfully planned tours, transport and event services.</p></div>
+<div><h3>Explore</h3><a href="tours.html">Tour Packages</a><a href="tickets.html">Ticket Assistance</a><a href="honeymoon.html">Honeymoon Packages</a><a href="cars.html">Car Rental</a></div>
+<div><h3>Contact</h3><a href="tel:+919954706995">+91 9954706995</a><a href="mailto:mohonkhirod@gmail.com">mohonkhirod@gmail.com</a><a href="booking.html">Send an Enquiry</a></div>
+</div><div class="copyright">© 2026 Mountain Tour & Travel Agency (MTTA). All rights reserved. · <a href="admin.html" style="display:inline;color:#c3d0d8">Local Enquiry Dashboard</a></div></div></footer>
+<script src="script.js"></script>
+</body></html>
